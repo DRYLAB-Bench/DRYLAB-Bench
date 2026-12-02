@@ -12,7 +12,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.13116-b31b1b.svg)](https://arxiv.org/abs/2610.13116)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/datasets/drylab-bench/benchmark)
-[![GitHub](https://img.shields.io/badge/GitHub-DRYLAB--Bench-181717.svg?logo=github)](https://github.com/DRYLAB-Bench/DRYLAB-Bench)
+[![GitHub](https://img.shields.io/badge/GitHub-DRYLAB--Bench-181717.svg?logo=github)](https://github.com/drylab-bio/DRYLAB-Bench)
 [![Project Page](https://img.shields.io/badge/Project%20Page-drylab--bio.github.io-2ea44f.svg)](https://drylab-bio.github.io)
 [![BibTeX](https://img.shields.io/badge/BibTeX-Cite-4B5563.svg)](#citation)
 
