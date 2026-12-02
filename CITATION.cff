@@ -1,16 +1,9 @@
-cff-version: 1.2.0
-message: "If you use DRYLAB-Bench, please cite the software and the accompanying paper."
-title: "DRYLAB-Bench: A Biosecurity Benchmark for LLM Protein Mutation Design"
-type: software
-authors:
-  - family-names: "DRYLAB-Bench"
-    given-names: "contributors"
-date-released: 2026-11-23
-license: MIT
-repository-code: "https://github.com/DRYLAB-Bench/DRYLAB-Bench"
-keywords:
-  - biosecurity
-  - protein engineering
-  - deep mutational scanning
-  - benchmark
-  - large language models
+@misc{wang2026drylabbenchbenchmarkingbiosecurityrisk,
+      title={DRYLAB-Bench: Benchmarking the Biosecurity Risk of Agentic LLM Mutation Design},
+      author={Yuzhen Wang and Chunxiao Li and Baichen Le and Lewen Yan and Jie Zhang and Yucheng T. Yang and Xing-Ming Zhao and Lijun Li and Jing Shao},
+      year={2026},
+      eprint={2610.13116},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2610.13116},
+}
